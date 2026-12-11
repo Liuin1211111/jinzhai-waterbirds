@@ -1388,38 +1388,396 @@ const monitoringData = {
       "family": "翠鸟科"
     }
   },
-  "photos": [
-    [
-      "中华秋沙鸭",
-      "bird-158.webp",
-      "雄鸟"
+  "photos": {
+    "凤头䴙䴘": [
+      {
+        "src": "bird-166.webp",
+        "credit": "2025、2026 年度报告附录 IX"
+      }
     ],
-    [
-      "斑嘴鸭",
-      "bird-162.webp",
-      ""
+    "小䴙䴘": [
+      {
+        "src": "birds/2026-appendix-09.webp",
+        "credit": "2026 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2025-appendix-17.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-15.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
     ],
-    [
-      "白鹭",
-      "bird-167.webp",
-      ""
+    "白鹭": [
+      {
+        "src": "bird-167.webp",
+        "credit": "2026 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2025-appendix-13.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-11.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
     ],
-    [
-      "普通鸬鹚",
-      "bird-168.webp",
-      ""
+    "苍鹭": [
+      {
+        "src": "birds/2025-appendix-14.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-14.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
     ],
-    [
-      "凤头䴙䴘",
-      "bird-166.webp",
-      ""
+    "大白鹭": [
+      {
+        "src": "birds/2025-appendix-16.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-13.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
     ],
-    [
-      "冠鱼狗",
-      "bird-171.webp",
-      ""
+    "白枕鹤": [
+      {
+        "src": "birds/2024-appendix-01.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "灰鹤": [
+      {
+        "src": "birds/2024-appendix-05.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "白骨顶": [
+      {
+        "src": "birds/2026-appendix-18.webp",
+        "credit": "2026 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2025-appendix-03.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-08.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "黑水鸡": [
+      {
+        "src": "birds/2026-appendix-17.webp",
+        "credit": "2026 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2025-appendix-02.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-09.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "反嘴鹬": [
+      {
+        "src": "birds/2026-figure-5-36.webp",
+        "credit": "2026 年度报告图 5-36",
+        "label": "物种参考图"
+      }
+    ],
+    "金眶鸻": [
+      {
+        "src": "birds/2024-appendix-07.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "灰头麦鸡": [
+      {
+        "src": "birds/2026-appendix-03.webp",
+        "credit": "2026 年度报告附录 IX"
+      }
+    ],
+    "凤头麦鸡": [
+      {
+        "src": "birds/2026-appendix-04.webp",
+        "credit": "2026 年度报告附录 IX"
+      }
+    ],
+    "青脚鹬": [
+      {
+        "src": "birds/2025-appendix-15.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-06.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "西伯利亚银鸥": [
+      {
+        "src": "birds/2024-figure-5-24.webp",
+        "credit": "2024 年度报告图 5-24",
+        "label": "物种参考图"
+      }
+    ],
+    "红嘴鸥": [
+      {
+        "src": "birds/2026-figure-5-42.webp",
+        "credit": "2026 年度报告图 5-42",
+        "label": "物种参考图"
+      }
+    ],
+    "灰翅浮鸥": [
+      {
+        "src": "birds/2024-figure-5-25.webp",
+        "credit": "2024 年度报告图 5-25",
+        "label": "物种参考图"
+      }
+    ],
+    "白翅浮鸥": [
+      {
+        "src": "birds/2026-figure-5-43.webp",
+        "credit": "2026 年度报告图 5-43",
+        "label": "物种参考图"
+      }
+    ],
+    "普通鸬鹚": [
+      {
+        "src": "bird-168.webp",
+        "credit": "2026 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2025-appendix-07.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-10.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "灰雁": [
+      {
+        "src": "birds/2024-figure-5-28.webp",
+        "credit": "2024 年度报告图 5-28",
+        "label": "物种参考图"
+      }
+    ],
+    "普通秋沙鸭": [
+      {
+        "src": "birds/2024-appendix-17.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "白额雁": [
+      {
+        "src": "birds/2024-appendix-18.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "斑嘴鸭": [
+      {
+        "src": "bird-162.webp",
+        "credit": "2026 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2025-appendix-06.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-12.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "赤膀鸭": [
+      {
+        "src": "birds/2024-figure-5-32.webp",
+        "credit": "2024 年度报告图 5-32",
+        "label": "物种参考图"
+      }
+    ],
+    "豆雁": [
+      {
+        "src": "birds/2025-appendix-04.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-16.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "花脸鸭": [
+      {
+        "src": "birds/2026-figure-5-13.webp",
+        "credit": "2026 年度报告图 5-13",
+        "label": "物种参考图"
+      }
+    ],
+    "绿翅鸭": [
+      {
+        "src": "birds/2026-appendix-07.webp",
+        "credit": "2026 年度报告附录 IX",
+        "label": "雌鸟"
+      },
+      {
+        "src": "birds/2026-appendix-08.webp",
+        "credit": "2026 年度报告附录 IX",
+        "label": "雄鸟"
+      },
+      {
+        "src": "birds/2025-appendix-05.webp",
+        "credit": "2025 年度报告附录 IX"
+      }
+    ],
+    "绿头鸭": [
+      {
+        "src": "birds/2025-appendix-12.webp",
+        "credit": "2025 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-04.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "小天鹅": [
+      {
+        "src": "birds/2026-appendix-16.webp",
+        "credit": "2025、2026 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-02.webp",
+        "credit": "2024 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2024-appendix-03.webp",
+        "credit": "2024 年度报告附录 IX"
+      }
+    ],
+    "鸳鸯": [
+      {
+        "src": "birds/2026-appendix-05.webp",
+        "credit": "2026 年度报告附录 IX"
+      },
+      {
+        "src": "birds/2025-appendix-08.webp",
+        "credit": "2025 年度报告附录 IX"
+      }
+    ],
+    "中华秋沙鸭": [
+      {
+        "src": "birds/2026-appendix-01.webp",
+        "credit": "2026 年度报告附录 IX",
+        "label": "雌鸟"
+      },
+      {
+        "src": "bird-158.webp",
+        "credit": "2026 年度报告附录 IX",
+        "label": "雄鸟"
+      },
+      {
+        "src": "birds/2025-appendix-01.webp",
+        "credit": "2025 年度报告附录 IX"
+      }
+    ],
+    "白眼潜鸭": [
+      {
+        "src": "birds/2026-figure-5-15.webp",
+        "credit": "2026 年度报告图 5-15",
+        "label": "物种参考图"
+      }
+    ],
+    "夜鹭": [
+      {
+        "src": "birds/2026-figure-5-45.webp",
+        "credit": "2026 年度报告图 5-45",
+        "label": "物种参考图"
+      }
+    ],
+    "池鹭": [
+      {
+        "src": "birds/2026-figure-5-34.webp",
+        "credit": "2026 年度报告图 5-34",
+        "label": "物种参考图"
+      }
+    ],
+    "环颈鸻": [
+      {
+        "src": "birds/2026-appendix-13.webp",
+        "credit": "2026 年度报告附录 IX"
+      }
+    ],
+    "白腰草鹬": [
+      {
+        "src": "birds/2026-appendix-14.webp",
+        "credit": "2025、2026 年度报告附录 IX"
+      }
+    ],
+    "鹤鹬": [
+      {
+        "src": "birds/2025-appendix-18.webp",
+        "credit": "2025 年度报告附录 IX"
+      }
+    ],
+    "赤麻鸭": [
+      {
+        "src": "birds/2026-figure-5-18.webp",
+        "credit": "2026 年度报告图 5-18",
+        "label": "物种参考图"
+      }
+    ],
+    "红头潜鸭": [
+      {
+        "src": "birds/2026-figure-5-14.webp",
+        "credit": "2026 年度报告图 5-14",
+        "label": "物种参考图"
+      }
+    ],
+    "琵嘴鸭": [
+      {
+        "src": "birds/2026-figure-5-19.webp",
+        "credit": "2026 年度报告图 5-19",
+        "label": "物种参考图"
+      }
+    ],
+    "罗纹鸭": [
+      {
+        "src": "birds/2026-figure-5-20.webp",
+        "credit": "2026 年度报告图 5-20",
+        "label": "物种参考图"
+      }
+    ],
+    "赤颈鸭": [
+      {
+        "src": "birds/2026-figure-5-21.webp",
+        "credit": "2026 年度报告图 5-21",
+        "label": "物种参考图"
+      }
+    ],
+    "黄苇鳽": [
+      {
+        "src": "birds/2026-figure-5-28.webp",
+        "credit": "2026 年度报告图 5-28",
+        "label": "物种参考图"
+      }
+    ],
+    "冠鱼狗": [
+      {
+        "src": "bird-171.webp",
+        "credit": "2026 年度报告附录 IX"
+      }
+    ],
+    "斑鱼狗": [
+      {
+        "src": "birds/2026-figure-5-33.webp",
+        "credit": "2026 年度报告图 5-33",
+        "label": "物种参考图"
+      }
     ]
-  ],
+  },
   "protection": {
     "中华秋沙鸭": "国家一级",
     "白枕鹤": "国家一级",

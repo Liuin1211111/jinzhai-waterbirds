@@ -162,10 +162,16 @@ function website() {
     const level = $("protection").value;
     const selected = names.filter(name => match(name,text) && (!level || protection[name] === level));
     $("catalog-status").textContent = `${selected.length} 种${level ? " · 保护级别依据调查报告" : ""}`;
-    $("catalog").innerHTML = selected.map(name => `<button class="catalog-item" type="button" data-bird="${esc(name)}">
-      <strong>${esc(name)}</strong><i lang="la">${esc(reportName(name,latest))}</i>
-      <small>${esc([species[name].family,protection[name]].filter(Boolean).join(" · "))}</small>
-      </button>`).join("") || `<p class="muted">没有匹配的鸟种。</p>`;
+    $("catalog").innerHTML = selected.map(name => {
+      const cover = photos[name]?.[0];
+      return `<button class="catalog-item" type="button" data-bird="${esc(name)}">
+        ${cover ? `<img class="catalog-thumb" src="./${esc(cover.src)}" alt="" loading="lazy" decoding="async">` : ""}
+        <span class="catalog-copy">
+          <strong>${esc(name)}</strong><i lang="la">${esc(reportName(name,latest))}</i>
+          <small>${esc([species[name].family,protection[name]].filter(Boolean).join(" · "))}</small>
+        </span>
+      </button>`;
+    }).join("") || `<p class="muted">没有匹配的鸟种。</p>`;
   }
   const viewer = $("viewer");
   function openViewer(title,body) {
@@ -173,19 +179,35 @@ function website() {
     $("viewer-body").innerHTML = body;
     viewer.showModal();
   }
+  function birdPhoto(name, {src, credit, label}) {
+    const alt = [name, label].filter(Boolean).join("，");
+    const caption = [label, credit].filter(Boolean).join("，");
+    return `<figure class="bird-photo">
+      <img src="./${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async">
+      <figcaption>${esc(caption)}</figcaption>
+    </figure>`;
+  }
   function showBird(name) {
     const {order,family} = species[name];
-    const cover = photos.find(photo => photo[0] === name);
+    const [cover, ...morePhotos] = photos[name] ?? [];
     const yearRows = years.map(year => {
       const counts = ["m","x"].map(zone => sum(getCounts(year,zone,name)));
+      const total = sum(counts);
       const latin = species[name].names[year];
       return `<tr><th scope="row">${esc(winter[year].title)}</th><td class="latin">${latin ? esc(latin) : "—"}</td>
-        ${counts.map(count => `<td class="num">${count ? fmt(count) : "未记录"}</td>`).join("")}</tr>`;
+        ${[...counts, total].map(count => `<td class="num">${count ? fmt(count) : "未记录"}</td>`).join("")}</tr>`;
     }).join("");
-    openViewer(name,`${cover ? `<img src="./${esc(cover[1])}" alt="${esc(name)}">` : ""}
-      <p>${esc([order,family,protection[name]].filter(Boolean).join(" · "))}</p>
-      <div class="table-scroll"><table><thead>${tableHead([["越冬季",false],["报告学名",false],["梅山（只）",true],["响洪甸（只）",true]])}</thead><tbody>${yearRows}</tbody></table></div>
-      <p class="small muted">2025–2026 越冬季数量包括各水库的上下游主要河流样点。</p>`);
+    const headers = [["越冬季",false],["报告学名",false],["梅山（只）",true],["响洪甸（只）",true],["合计（只）",true]];
+    openViewer(name,`<p class="muted">${esc([order,family,protection[name]].filter(Boolean).join(" · "))}</p>
+      <div class="bird-detail">
+        ${cover ? birdPhoto(name, cover) : '<p class="muted">报告中暂无该物种的照片。</p>'}
+        <div class="bird-records">
+          <h3>历年观测记录</h3>
+          <div class="table-scroll"><table><thead>${tableHead(headers)}</thead><tbody>${yearRows}</tbody></table></div>
+          <p class="small muted">2025–2026 越冬季数量包括各水库的上下游主要河流样点。</p>
+        </div>
+      </div>
+      ${morePhotos.length ? `<div class="bird-photo-grid">${morePhotos.map(photo => birdPhoto(name, photo)).join("")}</div>` : ""}`);
   }
   $("catalog").addEventListener("click",event => {
     const button = event.target.closest("[data-bird]");
@@ -193,14 +215,6 @@ function website() {
   });
   $("species-query").addEventListener("input",renderCatalog);
   $("protection").addEventListener("change",renderCatalog);
-  $("gallery-grid").innerHTML = photos.map(([name,src,caption]) => `<figure class="panel">
-    <button class="image-button" type="button" data-bird="${esc(name)}" aria-label="查看${esc(name)}现场照片和历年记录">
-      <img src="./${esc(src)}" alt="${esc([name,caption].filter(Boolean).join("，"))}" loading="lazy">
-    </button><figcaption><strong>${esc(name)}</strong>${caption ? `<span>${esc(caption)}</span>` : ""}</figcaption></figure>`).join("");
-  $("gallery-grid").addEventListener("click",event => {
-    const button = event.target.closest("[data-bird]");
-    if (button) showBird(button.dataset.bird);
-  });
   $("open-map").addEventListener("click",() => openViewer("2026 年度水鸟监测样点分布",
     '<img src="./map.webp" alt="梅山水库、响洪甸水库以及上下游主要河流的水鸟监测样点"><p class="small muted">来源为 2026 年度监测报告图 4-1。</p>'));
   $("close-viewer").addEventListener("click",() => viewer.close());

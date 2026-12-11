@@ -7,9 +7,9 @@
   <meta name="description" content="金寨县响洪甸水库和梅山水库越冬水鸟调查档案。按越冬季、水库和月份探索监测数据。">
   <title>金寨水鸟｜双水库水鸟群落长期观测平台</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="data.js" defer></script>
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="data.js?v=3" defer></script>
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">跳至正文</a>
@@ -20,7 +20,7 @@
       <span><b>金寨水鸟</b><small>双水库长期观测</small></span>
     </a>
     <nav aria-label="主导航">
-      <a href="#overview">项目概览</a><a href="#data">监测数据</a><a href="#species">物种名录</a><a href="#gallery">调查影像</a>
+      <a href="#overview">项目概览</a><a href="#data">监测数据</a><a href="#species">物种名录</a>
     </nav>
   </div>
 </header>
@@ -126,7 +126,7 @@
   </section>
   <section class="section band" id="species" aria-labelledby="species-title">
     <div class="wrap">
-      <div class="section-head"><h2 id="species-title">物种名录</h2><p>历年调查名录按中文名合并。点选鸟种可查看逐年记录及报告中的学名。</p></div>
+      <div class="section-head"><h2 id="species-title">物种名录</h2><p>点选鸟种可查看报告照片及各越冬季的观测只数。</p></div>
       <div class="catalog-tools">
         <label>搜索物种<input type="search" id="species-query" placeholder="输入中文名、学名或科名" autocomplete="off"></label>
         <label>报告列载的保护级别<select id="protection"><option value="">全部物种</option><option>国家一级</option><option>国家二级</option></select></label>
@@ -135,13 +135,9 @@
       <div id="catalog" class="catalog"></div>
     </div>
   </section>
-  <section class="section wrap" id="gallery" aria-labelledby="gallery-title">
-    <div class="section-head"><h2 id="gallery-title">调查影像</h2><p>2026 年度监测报告附录 IX 收录的水鸟现场照片。</p></div>
-    <div class="gallery-grid" id="gallery-grid"></div>
-  </section>
 </main>
 <footer><div class="wrap footer-inner"><b>金寨水鸟</b><a href="#top">返回顶部</a></div></footer>
 <dialog id="viewer" aria-labelledby="viewer-title"><div class="dialog-head"><h2 id="viewer-title"></h2><button type="button" class="button bordered" id="close-viewer">关闭</button></div><div id="viewer-body"></div></dialog>
-<noscript><p class="wrap noscript">请启用 JavaScript，以浏览监测数据、物种名录和调查影像。</p></noscript>
+<noscript><p class="wrap noscript">请启用 JavaScript，以浏览监测数据和物种名录。</p></noscript>
 </body>
 </html>
