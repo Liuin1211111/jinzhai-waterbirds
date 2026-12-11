@@ -214,7 +214,6 @@ function website() {
   $("survey-total").firstChild.nodeValue = sum(years.map(year => winter[year].dates.length));
   $("species-total").firstChild.nodeValue = names.length;
   $("overview-period").textContent = `${Number(years[0])-1} 年 11 月至 ${latest} 年 2 月调查批次`;
-  $("source-list").innerHTML = years.map(year => `<li><b>${esc(winter[year].title)}</b><br>${esc(winter[year].source)}</li>`).join("");
   renderAnnual("count");
   renderZone(selectedZone);
   renderData();
