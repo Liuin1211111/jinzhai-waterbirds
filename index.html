@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#162f2c">
+  <meta name="description" content="金寨县响洪甸水库和梅山水库越冬水鸟调查档案。按越冬季、水库和月份探索监测数据。">
+  <title>金寨水鸟｜双水库水鸟群落长期观测平台</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="金寨水鸟，回到首页">
+      <span class="brand-mark" aria-hidden="true"><img src="./favicon.svg" width="42" height="42" alt=""></span>
+      <span><b>金寨水鸟</b><small>双水库长期观测</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="#overview">项目概览</a><a href="#data">监测数据</a><a href="#species">物种名录</a><a href="#gallery">调查影像</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="page-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">安徽省六安市金寨县</p>
+        <h1 id="page-title">水鸟群落<br>长期观测平台</h1>
+        <p class="hero-place">响洪甸水库 <span aria-hidden="true">／</span> 梅山水库</p>
+        <p class="hero-desc">从库区到相连河流，记录两座水库每个越冬季的水鸟物种和观测数量。</p>
+        <div class="actions"><a class="button light" href="#data">探索监测数据</a><a class="button outline" href="#sites">查看观测区域</a></div>
+      </div>
+      <figure class="hero-photo">
+        <img src="./xianghongdian.webp" alt="响洪甸水库岸边望向冬日开阔水面与群山" fetchpriority="high">
+        <figcaption>响洪甸水库 · 2026 年度监测报告生境照片</figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="wrap stats-wrap">
+    <dl class="stats">
+      <div><dt>监测区域</dt><dd>2<span>座水库</span></dd></div>
+      <div><dt>历史调查覆盖</dt><dd id="season-total">3<span>个越冬季</span></dd></div>
+      <div><dt>累计实地调查</dt><dd id="survey-total">12<span>轮</span></dd></div>
+      <div><dt>历年名录去重</dt><dd id="species-total">45<span>种鸟类</span></dd></div>
+    </dl>
+  </div>
+  <section class="section wrap" id="overview" aria-labelledby="overview-title">
+    <div class="section-head">
+      <h2 id="overview-title">越冬监测总览</h2>
+      <p id="overview-period">2023 年 11 月至 2026 年 2 月调查批次</p>
+    </div>
+    <div class="overview-grid">
+      <div class="panel chart-panel">
+        <div class="panel-head">
+          <h3>历年调查记录</h3>
+          <div class="metric-tabs" aria-label="年度图表指标">
+            <button type="button" data-metric="count" aria-pressed="true">观测数量</button>
+            <button type="button" data-metric="richness" aria-pressed="false">物种数</button>
+          </div>
+        </div>
+        <div id="annual-chart" class="annual-chart" aria-live="polite"></div>
+        <p id="annual-caption" class="small muted"></p>
+      </div>
+      <aside class="panel methods">
+        <h3>调查方法</h3>
+        <dl>
+          <div><dt>季节与频次</dt><dd>各越冬季开展四轮观测，按 11 月、12 月、1 月和 2 月归档。</dd></div>
+          <div><dt>分区直数法</dt><dd>在彼此独立的样区内，用双筒或单筒望远镜识别并计数，记录鸟种、数量和小生境。</dd></div>
+          <div><dt>覆盖范围变化</dt><dd>2024 年度每库 14 个样点，2025 年度各增至 15 个。2026 年度保留库区点位，并在两库上下游各新增 6 个样点。</dd></div>
+        </dl>
+        <a class="text-link" href="#sources">查看数据口径与来源</a>
+      </aside>
+    </div>
+  </section>
+  <section class="section band" id="sites" aria-labelledby="sites-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="sites-title">观测区域</h2><p>对照样点分布，查看两座水库的调查覆盖与鸟类记录。</p></div>
+      <div class="sites-grid">
+        <figure class="panel map-card">
+          <button class="image-button" id="open-map" type="button" aria-label="放大监测样点分布图">
+            <img src="./map.webp" alt="两座水库及主要河流的水鸟监测样点分布，梅山水库在左，响洪甸水库在右" loading="lazy">
+            <span class="map-zoom">放大图件</span>
+          </button>
+          <figcaption>水鸟监测样点分布 · 2026 年度报告图 4-1</figcaption>
+        </figure>
+        <article class="panel reservoir">
+          <div class="zone-switch" aria-label="选择观测区域">
+            <button type="button" data-zone="x" aria-pressed="true">响洪甸水库</button>
+            <button type="button" data-zone="m" aria-pressed="false">梅山水库</button>
+          </div>
+          <div id="zone-detail" class="zone-detail" aria-live="polite"></div>
+          <a id="zone-data" class="button primary" href="#data">查看该水库数据</a>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap" id="data" aria-labelledby="data-title">
+    <div class="section-head">
+      <h2 id="data-title">监测数据</h2><p>按越冬季、水库和调查轮次浏览记录，或下载当前筛选结果。</p>
+    </div>
+    <div class="panel data-panel">
+      <form class="filters" id="data-filter">
+        <label>越冬季<select id="season"></select></label>
+        <label>水库<select id="reservoir"><option value="all">两库合计</option><option value="x">响洪甸水库</option><option value="m">梅山水库</option></select></label>
+        <label>调查轮次<select id="round"></select></label>
+        <label class="query">搜索鸟种<input type="search" id="bird-query" placeholder="如 斑嘴鸭、Anas" autocomplete="off"></label>
+      </form>
+      <p id="data-scope" class="data-scope" aria-live="polite"></p>
+      <div id="monthly-chart" class="monthly-chart"></div>
+      <div class="table-head">
+        <h3 id="rows-title" aria-live="polite">逐种观测记录</h3>
+        <button id="csv" type="button" class="button bordered">下载 CSV</button>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="逐种观测记录表">
+        <table><thead id="data-thead"></thead><tbody id="data-tbody"></tbody></table>
+      </div>
+      <p class="small muted table-note">单位为只。表内 0 表示该轮调查未记录到该物种。整季数量为各轮观测值之和，可能包含重复观测的个体。</p>
+      <details id="indices">
+        <summary>查看本季报告的 α 多样性指数</summary>
+        <div id="index-content"></div>
+      </details>
+    </div>
+  </section>
+  <section class="section band" id="species" aria-labelledby="species-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="species-title">物种名录</h2><p>历年调查名录按中文名合并。点选鸟种可查看逐年记录及报告中的学名。</p></div>
+      <div class="catalog-tools">
+        <label>搜索物种<input type="search" id="species-query" placeholder="输入中文名、学名或科名" autocomplete="off"></label>
+        <label>报告列载的保护级别<select id="protection"><option value="">全部物种</option><option>国家一级</option><option>国家二级</option></select></label>
+      </div>
+      <p id="catalog-status" class="small muted" aria-live="polite"></p>
+      <div id="catalog" class="catalog"></div>
+    </div>
+  </section>
+  <section class="section wrap" id="gallery" aria-labelledby="gallery-title">
+    <div class="section-head"><h2 id="gallery-title">调查影像</h2><p>2026 年度监测报告附录 IX 收录的水鸟现场照片。</p></div>
+    <div class="gallery-grid" id="gallery-grid"></div>
+  </section>
+  <section class="section source-section" id="sources" aria-labelledby="sources-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="sources-title">数据来源与口径</h2></div>
+      <div class="sources-grid">
+        <div><h3>调查报告</h3><ul id="source-list"></ul></div>
+        <div><h3>统计口径</h3>
+          <ul>
+            <li>逐种月计数采用附录 IV、V，物种名录核对附录 III。样点覆盖取自第 4.1 节，调查日期取自表 2-2，α 多样性指数取自第 5.5 节。</li>
+            <li>第四轮按报告归入 2 月批次，2024 年度该轮跨至 3 月，2026 年度实际安排在 3 月 2–4 日。2025 年度附录 V 标题沿用上一季日期，表内月份和正文对应 2024–2025 越冬季。</li>
+            <li>2024 年度响洪甸水库首轮丰富度采用附录 V 的 21 种，与正文第 5.1 节一致。2025 年度小天鹅按两库附录合计为 31 只，报告摘要同期对比写为 21 只。</li>
+            <li>2026 年度汇总包含新增河流样点。各季记录量受覆盖范围、观测窗口和集群活动影响，跨季图用于查看调查记录。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><b>金寨水鸟</b><a href="#top">返回顶部</a></div></footer>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="dialog-head"><h2 id="viewer-title"></h2><button type="button" class="button bordered" id="close-viewer">关闭</button></div><div id="viewer-body"></div></dialog>
+<noscript><p class="wrap noscript">请启用 JavaScript，以浏览监测数据、物种名录和调查影像。</p></noscript>
+</body>
+</html>
