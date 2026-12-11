@@ -1,0 +1,13 @@
+{
+  "name": "Jinzhai Waterbirds",
+  "forwardPorts": [
+    8000
+  ],
+  "portsAttributes": {
+    "8000": {
+      "label": "金寨水鸟私密预览",
+      "onAutoForward": "notify"
+    }
+  },
+  "postStartCommand": "nohup python3 -m http.server 8000 --bind 127.0.0.1 </dev/null >/tmp/jinzhai-waterbirds-preview.log 2>&1 &"
+}
